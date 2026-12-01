@@ -3,6 +3,10 @@
 Changelog for AMRAdapterUnity. 
 UnityAds [changelog](https://github.com/Unity-Technologies/unity-ads-ios/releases)
 
+## [4.22.0] - 2026-12-01
+### Updated
+- Official release for UnityAds 4.22.0
+
 ## [4.21.0] - 2026-10-05
 ### Updated
 - Official release for UnityAds 4.21.0
